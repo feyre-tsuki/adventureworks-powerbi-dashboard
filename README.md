@@ -2,7 +2,7 @@
 
 A three-page Power BI report exploring commercial performance, product profitability, and customer behavior for AdventureWorks from 2011 to 2013. Built with a focus on clean visual hierarchy, custom navigation, and practical DAX metrics.
 
-[View Static PDF](AdventureWorks_Sales_Analytics.pdf) | Source file: `AdventureWorks_Sales_Analytics.pbix`
+[View static PDF](AdventureWorks_Sales_Analytics.pdf) | Source file: `AdventureWorks_Sales_Analytics.pbix`
 
 ## Report Structure
 
@@ -12,13 +12,13 @@ A three-page Power BI report exploring commercial performance, product profitabi
 
 ## Dashboard Preview
 
-### Overview
+### 1. Overview
 ![Overview](01_overview.png)
 
-### Products
+### 2. Products
 ![Products](02_products.png)
 
-### Customers
+### 3. Customers
 ![Customers](03_customers.png)
 
 ## Stack and Techniques
